@@ -72,8 +72,8 @@ This is the primary setup path. It starts the complete local ecosystem:
 #### 1. Clone
 
 ```bash
-git clone https://github.com/poddarchhatri-source/codebase-intelligence.git
-cd codebase-intelligence
+git clone https://github.com/poddarchhatri-source/codebase-intelligence-prince.git
+cd codebase-intelligence-prince
 ```
 
 #### 2. Configure environment
